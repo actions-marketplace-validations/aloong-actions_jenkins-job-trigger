@@ -39,7 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: trigger jenkins job
-        uses: actions/jenkins-job-trigger@v1
+        uses: aloong-actions/jenkins-job-trigger@v1
         with:
           jenkins-url: 'https://your-jenkins.com'
           jenkins-user: ${{ secrets.JENKINS_USER }}
@@ -56,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: trigger jenkins job
-        uses: actions/jenkins-job-trigger@v1
+        uses: aloong-actions/jenkins-job-trigger@v1
         with:
           jenkins-url: 'https://your-jenkins.com'
           jenkins-user: ${{ secrets.JENKINS_USER }}
@@ -81,7 +81,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: trigger jenkins job
-        uses: actions/jenkins-job-trigger@v1
+        uses: aloong-actions/jenkins-job-trigger@v1
         with:
           jenkins-url: 'https://your-jenkins.com'
           jenkins-user: ${{ secrets.JENKINS_USER }}
