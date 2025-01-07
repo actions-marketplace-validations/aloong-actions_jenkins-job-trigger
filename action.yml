@@ -1,5 +1,5 @@
 # action.yml
-name: 'Jenkins Job Trigger in Go'
+name: 'Jenkins Job Trigger Plus'
 description: 'Trigger Jenkins job and wait for the result'
 branding:
   icon: 'arrow-right-circle'
