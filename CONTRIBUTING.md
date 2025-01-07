@@ -41,8 +41,6 @@ You can contribute in several ways. Here are some example:
 
 8. Push to your fork and submit a pull request
 
-[Video of Development Introduction (Mandarin)](https://trendmicro.sharepoint.com/:v:/s/InnerSourceTW_prog-RepoHosts/ERhOVOKxcNVNpR1I41EBhhgBt8-oZ7o1dfT2GqMzbQHkVg?e=VAF6Tw)
-
 ## Report bugs
 
 Before submitting a new issue, try to make sure someone hasn't already reported the problem. Look through the [existing issues](https://github.com/aloong-actions/jenkins-job-trigger/issues) for similar issues.
